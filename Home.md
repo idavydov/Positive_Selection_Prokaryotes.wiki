@@ -3,7 +3,7 @@ This wiki is to see what's going on with the Swiss-Russia bilateral project on p
 ### Subprojects
 * [[Selectoscope|Selectoscope]]
 * [[Horizontal Gene Transfer|Horizontal Gene Transfer]]
-* [[Leading/lagging strand transfer|Leading/lagging strand transfer]]
+* [[Leading/lagging strands transfer|Leading/lagging strands transfer]]
 
 ### Ideas
 * Effect of GC-change on positive selection detection
