@@ -1,5 +1,9 @@
 Selectoscope is a pipeline to run positive selection analysis. The project goal is to make possible positive selection analysis with all required steps (i.e. tree construction, alignment & filtering, fast codeml). The idea is that user installs the docker image and then he can run analysis on large amounts of data easily.
 
+# Participants
+* Iakov
+* Andrey
+
 # Technology
 Selectoscope is based on [docker](https://www.docker.com/), a lightweight container for virtual machine images. 
 
