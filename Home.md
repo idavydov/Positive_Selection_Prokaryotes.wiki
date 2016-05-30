@@ -5,6 +5,9 @@ This wiki is to see what's going on with the Swiss-Russia bilateral project on p
 * [[Horizontal Gene Transfer|Horizontal Gene Transfer]]
 * [[Leading/lagging strands transfer|Leading/lagging strands transfer]]
 
+### Meetings summary
+* [[30.05.2016 video conference, summary]]
+
 ### Ideas
 * Effect of GC-change on positive selection detection
 
