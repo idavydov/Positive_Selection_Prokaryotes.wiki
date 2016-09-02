@@ -1,8 +1,8 @@
 ### Data
 To date we have obtained results for three sets of genomes.
-* 12 genomes _Y. pestis_. According to rearrangement reconstruction we obtained 41 inter-replichore inversion but most of them occurred on leafs that agrees with the fact that phylogenetic tree of Y. pestis based on sequence comparison have short internal branches. High rate of inter-replichore inversions in _Y.pestis_ is confirmed by GC-skews. 
-This results are prepared for publishing and sent to journal but we are interested in extending the article by selection analysis.
-In response to reviewer critique the genome data under consideration might be updated to take into account recently sequenced strains (20 new strains are available).
+* 12 genomes _Y. pestis_. According to rearrangement reconstruction we obtained 41 inter-replichore inversions but most of them occurred on leafs that agrees with the fact that phylogenetic tree of Y. pestis based on sequence comparison has short internal branches. High rate of inter-replichore inversions in _Y.pestis_ is confirmed by GC-skews.
+ 
+This results are prepared for publishing and sent to journal but we are interested in extending the article by selection analysis. In response to reviewer critique the genome data under consideration might be updated to take into account recently sequenced strains (20 new strains are available).
 * 16 _B. mallei_. All genomes contain two chromosomes.
 * _Shigella_ spp.
 
