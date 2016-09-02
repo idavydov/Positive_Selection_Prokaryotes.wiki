@@ -5,8 +5,8 @@ We use available complete bacterial genome sequences from NCBI database. Whole-g
 ### Data
 To date we have obtained results for three sets of genomes.
 1. 16 _B. mallei_. All genomes contain two chromosomes.
-2. 12 genomes _Y. pestis_. For further research these data may be updated to take into account recently sequenced strains.
-3. _Shigella_ spp.
+1. 12 genomes _Y. pestis_. For further research these data may be updated to take into account recently sequenced strains.
+1. _Shigella_ spp.
 
 
 ### Conferences/Publications
