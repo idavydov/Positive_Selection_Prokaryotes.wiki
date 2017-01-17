@@ -8,6 +8,7 @@ This wiki is to see what's going on with the Swiss-Russia bilateral project on p
 ### Meetings summary
 * [[30.05.2016 video conference, summary]]
 * [[8-15.09.2016 visit, summary]]
+* [[16-17.01.2017 visit, summary]
 
 ### Ideas
 * Effect of GC-change on positive selection detection
